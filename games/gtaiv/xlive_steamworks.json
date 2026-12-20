@@ -1,0 +1,104 @@
+{
+  "log": {
+    "level": "debug"
+  },
+  "steam": {
+    "app_id": 12210,
+    "required": true
+  },
+  "title": {
+    "title_id": 1414793275
+  },
+  "users": {
+    "ascii_gamertags": true
+  },
+  "achievements": {
+    "name_format": "GTAIV_MP_%u",
+    "local_fallback": true,
+    "map": {
+      "1": "THETOUR",
+      "2": "SCOREDARTGAME",
+      "3": "POOLWIN",
+      "4": "QUBBEAT",
+      "5": "MELEECOUNTER",
+      "6": "STREETRACE",
+      "7": "BIKEWHEELIE",
+      "8": "TURKEY",
+      "9": "SATAXI",
+      "10": "CARROLLS",
+      "11": "LOSERATING",
+      "12": "DRUGDONE",
+      "13": "SAGUNCAR",
+      "14": "CHAINREACTION",
+      "15": "WANTEDLEVEL6STARSURVIVAL",
+      "16": "KEYMISSION1",
+      "17": "IMPORTDONE",
+      "18": "WANTEDDONE",
+      "19": "VIGILDONE",
+      "20": "KEYMISSION0",
+      "21": "TAXIPASSANGER",
+      "22": "ALLHELITOURTAKEN",
+      "23": "DATING",
+      "24": "SAHELI",
+      "25": "HALFMILLION",
+      "26": "KEYMISSION2",
+      "27": "OPENEDALDERNEY",
+      "28": "SMSTHEFTDONE",
+      "29": "USJDONE",
+      "30": "ASSASSIN",
+      "31": "HIDDENPACKAGES",
+      "32": "UNDERALLBRIDGES",
+      "33": "SABOMBCAR",
+      "34": "KEYMISSION3",
+      "35": "FRIENDSLIKEYOU",
+      "36": "METRANDOM",
+      "37": "KEYMISSION4",
+      "38": "STORYDONE",
+      "39": "STREETLIGHTSDOWN",
+      "40": "GAMECOMPLETION100",
+      "51": "E1INTRO",
+      "52": "E1BECOMELEADER",
+      "53": "E1FINISHSTORY",
+      "54": "E1KNOCKOFF",
+      "55": "E1BUDDYSTAT",
+      "56": "E2BASEJUMP",
+      "57": "E2TRINITY",
+      "58": "E2GOLF",
+      "59": "E2FIGHTC",
+      "60": "E2DANCE",
+      "61": "E2DRUGS",
+      "62": "E2FREEFALL",
+      "63": "E2STORY",
+      "64": "E2FAIRFLAIR",
+      "65": "E2ALLFLAIR"
+    }
+  },
+  "leaderboards": {
+    "create_if_missing": false
+  },
+  "sessions": {
+    "lobby_distance_filter": 3,
+    "accept_any_peer": true
+  },
+  "network": {
+    "relay_only": false
+  },
+  "voice": {
+    "enabled": true,
+    "engine": "opus",
+    "push_to_talk": false,
+    "push_to_talk_key": "CAPSLOCK",
+    "input_device": "",
+    "output_device": "",
+    "bitrate": 32000,
+    "threshold_db": -50,
+    "input_gain": 100,
+    "output_volume": 100
+  },
+  "gtaiv": {
+    "voice_window_key": "F1"
+  },
+  "ui": {
+    "home_key_opens_overlay": true
+  }
+}
